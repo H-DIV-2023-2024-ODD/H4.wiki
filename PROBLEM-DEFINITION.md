@@ -4,50 +4,50 @@ A painting contractor needs a device which will help the manual painter to paint
 Table 1 : Questions and answers 
 |Sl. No| Questions| Answers | Objective| Constraint | Function |
 |------|---------|------|--------|-------|------| 
-|1|Should the machine be user friendly?|Yes|Yes|-|-|
-|2|Should the machine be automatic or manual?|The Machine should be semiautomatic|Yes|-|-|
-|3|What is the maximum paint capacity of the machine?|The maximum paint capacity is 2 liter|-|Yes|-|
-|4|Does the machine support custom paint colour mixing?|yes,it can mix custom colors based on input|Yes|-|-|
-|5|Does the machine have a warranty?|yes,it has 1 year warranty|-|Yes|-|
-|6|Is there a feature to adjust paint thickness?|yes|yes|-|-|
-|7|How does the machine powered?|It powered by electricity and rechargeable batteries|-|-|yes|
-|8|What is the expected completion time?|project completion is scheduled for 5 months|-|yes|-|
-|9|What other features are expected?|It should be clean and hygienic|yes|-|-|
-|10|How much machine can cost?|Try to make it within Rs 4000|-|yes|-|
-## 1.2 Basic Survey and Requirements 
-Table 2 : Observations  from a literature survey 
-|sl.No.|Observations from Survey|Requirements |
+|1| Should the machine be user friendly?|Yes|Yes|-|-|
+|2| Should the machine be automatic or manual?|The Machine should be semiautomatic.|Yes|-|-|
+|3| What is the maximum paint capacity of the machine?|The maximum paint capacity is 2 liter.|-|Yes|-|
+|4| Does the machine support custom paint colour mixing?|yes,it can mix custom colors based on input.|Yes|-|-|
+|5| Does the machine have a warranty?|Yes,it has 1 year warranty.|-|Yes|-|
+|6| Is there a feature to adjust paint thickness?|Yes|Yes|-|-|
+|7| How does the machine powered?|It powered by electricity and rechargeable batteries.|-|-|Yes|
+|8| What is the expected completion time?|project completion is scheduled for 5 months.|-|Yes|-|
+|9| What other features are expected?|It should be clean and hygienic.|Yes|-|-|
+|10| How much machine can cost?|Try to make it within Rs 3000.|-|Yes|-|
+## 1.2 Basic Survey and Requirements. 
+Table 2 : Observations  from a literature survey. 
+|Sl.No.|Observations from Survey|Requirements |
 |---|---|---|
-|1|Weight of machine|It should be easy to carry and transportable|
-|2|No of operations |The machine should work fine for at least 10 to 15 attempts|
-|3|cost|Machine should be built with minimum budget|
-|4|No of walls to be paint|the machine should paint 4 walls in 1day|
-|5|Material to be used|Material used to build,must be non toxic and light weight |
+|1| Weight of machine|It should be easy to carry and transportable.|
+|2| No of operations |The machine should work fine for at least 10 to 15 attempts.|
+|3| cost|Machine should be built with minimum budget.|
+|4| No of walls to be paint|The machine should paint 4 walls in 1 day.|
+|5| Material to be used|Material used to build,must be non toxic and light weight. |
 ## 1.3 Identifying Clients Objectives
-Table 3 : Objectives identified
+Table 3 : Objectives identified.
 |sl.No|Objectives|
 |---|---|
-|1|Machine should be Semi-automatic.|
-|2|Machine should be portable.|
-|3|Machine should be hygienic.|
-|4|Machine should be User-friendly.|
+|1| Machine should be Semi-automatic.|
+|2| Machine should be portable.|
+|3| Machine should be hygienic.|
+|4| Machine should be User-friendly.|
 ## Problem definition version 1.1:-
-Design a Semi-automatic Wall painting machine,which is able to do accurate and hygienic painting process, it should be portable and User-friendly.
+Design a Semi-automatic Wall painting machine, which is able to do accurate and hygienic painting process, it should be portable and User-friendly.
 ## 1.4 Identify constraints
 step 1: Prepare a list of design constraints
-Table  4 : Identified Constraints
+Table  4 : Identified Constraints.
 |sl.no|Constraints |
 |---|---|
-|01.| Budget limiting within ₹3000|
-|02.| The project should adhere to the allocated budget for design, development & implementation|
-|03.| The machine’s design should be compatible with existing painting technologies and standards|
-|04.| Ensure that the chosen hardware and software components meet the project’s requirements|
-|05.| The machine should be of specified quality standards for paint application|
-|06.| Machine should be able to have efficient coverage and consistency|
-|07.| Ensure the machine’s operation is safe for operators and bystanders|
-|08.| The machine should be designed for reliable, long-term operation with minimal downtime|
-|09.| Minimize the release of harmful emissions or materials during painting|
-|10.| Consider ease of maintenance and availability of spare parts|
+|01.| Budget limiting within ₹3000.|
+|02.| The project should adhere to the allocated budget for design, development & implementation.|
+|03.| The machine’s design should be compatible with existing painting technologies and standards.|
+|04.| Ensure that the chosen hardware and software components meet the project’s requirements.|
+|05.| The machine should be of specified quality standards for paint application.|
+|06.| Machine should be able to have efficient coverage and consistency.|
+|07.| Ensure the machine’s operation is safe for operators and bystanders.|
+|08.| The machine should be designed for reliable, long-term operation with minimal downtime.|
+|09.| Minimize the release of harmful emissions or materials during painting.|
+|10.| Consider ease of maintenance and availability of spare parts.|
 
 
 Problem Definition Version 1.2 :-
@@ -58,18 +58,18 @@ The Wall Painting Machine project presents an innovative solution for automating
 
 Step 1: Prepare a list of design functions
 
- Table 5: Identified Functions
+ Table 5: Identified Functions.
 
 |Sl. No|Functions|
 |----|-----| 
-|01.| Initialize the machine’s systems and sensors|
-|02.| Perform a self-check for readiness|
-|03.| Mix and prepare the paint with the desired color and consistency|
-|04.| Continuously monitor for obstacles and collisions|
-|05.| Generate maintenance alerts for timely servicing|
-|06.| Report quality metrics and deviations|
+|01.| Initialize the machine’s systems and sensors.|
+|02.| Perform a self-check for readiness.|
+|03.| Mix and prepare the paint with the desired color and consistency.|
+|04.| Continuously monitor for obstacles and collisions.|
+|05.| Generate maintenance alerts for timely servicing.|
+|06.| Report quality metrics and deviations.|
 |07.| Halt paint application at the designated endpoint|
-|08.| Confirm successful shutdown and machine readiness for future use|
+|08.| Confirm successful shutdown and machine readiness for future use.|
 
 ## Problem Definition Version 1.3 :-
 
