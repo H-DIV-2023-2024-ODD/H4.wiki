@@ -2,7 +2,7 @@
 
 A painting contractor needs a device which will help the manual painter to paint the walls of tall buildings to avoid the risk of accidental death.
 
-## 1.1 Questions and Answers
+## 1.1 Questions and Answers :
 
 Table 1 : Questions and answers. 
 
@@ -21,7 +21,7 @@ Table 1 : Questions and answers.
 
 
 
-## 1.2 Basic Survey and Requirements. 
+## 1.2 Basic Survey and Requirements :  
 Table 2 : Observations  from a literature survey.
  |Sl.No.|Observations from Survey|Requirements |
 |---|---|---|
@@ -33,7 +33,7 @@ Table 2 : Observations  from a literature survey.
 
 
 
-## 1.3 Identifying Clients Objectives
+## 1.3 Identifying Clients Objectives : 
 Table 3 : Objectives identified.
 |sl.No|Objectives|
 |---|---|
@@ -48,7 +48,7 @@ Table 3 : Objectives identified.
 
 Design a Semi-automatic Wall painting machine, which is able to do accurate and hygienic painting process, it should be portable and User-friendly.
 
-## 1.4 Identify constraints
+## 1.4 Identify constraints : 
 step 1: Prepare a list of design constraints
 Table  4 : Identified Constraints.
 |sl.no|Constraints |
@@ -71,7 +71,7 @@ The Wall Painting Machine project presents an innovative solution for automating
 
 
 
-## 1.5 Establish Functions
+## 1.5 Establish Functions : 
 Step 1: Prepare a list of design functions
  Table 5: Identified Functions.
 |Sl. No|Functions|
