@@ -63,7 +63,7 @@ The Wall Painting Machine project presents an innovative solution for automating
 
 Step 1: Prepare a list of design functions
 
-Table 5: Identified Functions
+## Table 5: Identified Functions
 
 01. Initialize the machine’s systems and sensors
 02. Perform a self-check for readiness
