@@ -50,6 +50,7 @@ Design a Semi-automatic Wall painting machine, which is able to do accurate and 
 
 ## 1.4 Identify constraints : 
 step 1: Prepare a list of design constraints.
+
 Table 4 : Identified Constraints.
 |sl.no|Constraints |
 |---|---|
@@ -73,6 +74,7 @@ The Wall Painting Machine project presents an innovative solution for automating
 
 ## 1.5 Establish Functions : 
 Step 1: Prepare a list of design functions.
+
 Table 5: Identified Functions.
 |Sl. No|Functions|
 |----|-----| 
