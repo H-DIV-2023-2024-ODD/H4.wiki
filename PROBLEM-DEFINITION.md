@@ -49,8 +49,8 @@ Table 3 : Objectives identified.
 Design a Semi-automatic Wall painting machine, which is able to do accurate and hygienic painting process, it should be portable and User-friendly.
 
 ## 1.4 Identify constraints : 
-step 1: Prepare a list of design constraints
-Table  4 : Identified Constraints.
+step 1: Prepare a list of design constraints.
+Table 4 : Identified Constraints.
 |sl.no|Constraints |
 |---|---|
 |01.| Budget limiting within ₹3000.|
@@ -72,8 +72,8 @@ The Wall Painting Machine project presents an innovative solution for automating
 
 
 ## 1.5 Establish Functions : 
-Step 1: Prepare a list of design functions
- Table 5: Identified Functions.
+Step 1: Prepare a list of design functions.
+Table 5: Identified Functions.
 |Sl. No|Functions|
 |----|-----| 
 |01.| Initialize the machine’s systems and sensors.|
