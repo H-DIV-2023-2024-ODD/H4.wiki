@@ -1,7 +1,8 @@
+# Indroduction To Team Members 
 ## Group Number: 4
 ## Name: Sujata Dambali
-## Mentor: Niranjan pattar
-## Project name: Introduction to team members
+## Mentor name : Niranjan pattar
+## Project name: Wall painting machine 
 
 |Sl.no|Name|Address|Hobbies|Photo|
 |-----|-----|-----|-----|-----|
