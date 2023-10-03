@@ -50,7 +50,7 @@ Table  4 : Identified Constraints
 |10.| Consider ease of maintenance and availability of spare parts|
 
 
-Problem definition version 1.2 :-
+Problem Definition Version 1.2 :-
 
 The Wall Painting Machine project presents an innovative solution for automating the process of wall decoration. This machine combines precision and artistry to create stunning wall paintings effortlessly. The design is equipped with a wide range of paintbrushes, color reservoirs, and advanced sensors. It can adapt to various wall sizes and shapes, ensuring consistent and accurate results. Safety features include emergency stop buttons and obstacle detection. Overall, this project obeys the above constraints and is user-friendly.
 
@@ -71,6 +71,6 @@ Step 1: Prepare a list of design functions
 |07.| Halt paint application at the designated endpoint|
 |08.| Confirm successful shutdown and machine readiness for future use|
 
-## Problem definition version 1.3 :-
+## Problem Definition Version 1.3 :-
 
 The Wall Painting Machine project presents an innovative solution for automating the process of wall decoration. This machine combines precision and artistry to create stunning wall paintings effortlessly. The design is equipped with a wide range of paintbrushes, color reservoirs, and advanced sensors. It can adapt to various wall sizes and shapes, ensuring consistent and accurate results. Safety features include emergency stop buttons and obstacle detection. Overall, this project obeys the above Functions and is user-friendly.
