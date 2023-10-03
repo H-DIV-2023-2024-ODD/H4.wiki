@@ -6,6 +6,6 @@
 
 |Sl.No|Name|Address|Hobbies|Photo|
 |----|---|---|----|---|
-
+|01|Aniket Patil|Patil galli,Belgum-590001|Shooting|
 
 
