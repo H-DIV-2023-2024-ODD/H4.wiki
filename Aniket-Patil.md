@@ -5,7 +5,7 @@
 ## Project Name : Wall Painting Machine
 
 |Sl.No|Name|Hobbies|Photo|
-|----|---|---|----|---|
+|----|---|---|----|
 |01|Aniket Patil|Rifle Shooting|![Aniket ](https://github.com/H-DIV-2023-2024-ODD/H4/assets/146083314/3f5b6df4-a47c-46e4-a0b6-587115b1b1b8)|
 |02|Sakshi Galatage|Gardening|![sakshi](https://github.com/H-DIV-2023-2024-ODD/H4/assets/146083314/cdb80771-4a60-4627-ab67-03d094d679f7)|
 |03|Mahendra Chikadani|Riding Bikes|![Mahendra ](https://github.com/H-DIV-2023-2024-ODD/H4/assets/146083314/eaa29fe4-5ded-4e0e-afd6-2c0ae35d0f1e)|
